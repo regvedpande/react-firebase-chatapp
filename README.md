@@ -2,6 +2,8 @@
 
 # React Chat Workspace
 
+[![CI checks](https://github.com/regvedpande/react-firebase-chatapp/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/react-firebase-chatapp/actions/workflows/ci-checks.yml)
+
 `React` &nbsp; `Vite` &nbsp; `Emoji Picker`
 
 A chat-interface prototype with a conversation list, message view, details panel and emoji picker dependency.
